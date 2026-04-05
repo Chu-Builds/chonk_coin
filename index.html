@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>$CHONK - The Heaviest Meme Coin</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🐱</span>
+                <span class="logo-text">$CHONK</span>
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#tokenomics">Tokenomics</a></li>
+                <li><a href="#roadmap">Roadmap</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#community" class="nav-cta">Join</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">⚠️ NOT FINANCIAL ADVICE ⚠️</div>
+                <h1 class="hero-title">
+                    <span class="glitch" data-text="CHONK">CHONK</span>
+                    <span class="hero-subtitle">The Only Coin That Matters</span>
+                </h1>
+                <p class="hero-description">
+                    A community-driven meme token built on pure chaos and good vibes. 
+                    Zero utility. Maximum personality. 
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-value">$4.2M</span>
+                        <span class="stat-label">Market Cap</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">12,420</span>
+                        <span class="stat-label">Holders</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">∞</span>
+                        <span class="stat-label">Meme Potential</span>
+                    </div>
+                </div>
+                <div class="hero-cta">
+                    <a href="#" class="btn btn-primary">Buy $CHONK</a>
+                    <a href="#" class="btn btn-secondary">View Chart</a>
+                    <a href="#" class="btn btn-ghost">Join Community</a>
+                </div>
+                <div class="contract-box">
+                    <span class="contract-label">Contract:</span>
+                    <code class="contract-address" id="contractAddress">0xCH0NK...42069</code>
+                    <button class="copy-btn" id="copyBtn" title="Copy to clipboard">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="chonk-coin">
+                    <div class="coin-inner">
+                        <span class="coin-face">🐱</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-grid"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">01 // ORIGIN STORY</span>
+                <h2 class="section-title">What is $CHONK?</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <p class="lead-text">
+                        Born from a viral Reddit post and raised by the internet, $CHONK represents the absolute unit of meme coins.
+                    </p>
+                    <p>
+                        We're not here to "disrupt blockchain technology" or "revolutionize DeFi." We're here because a fat cat meme made us laugh, and we decided to turn that laughter into a community.
+                    </p>
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <span class="feature-icon">🔥</span>
+                            <div>
+                                <h4>Liquidity Burned</h4>
+                                <p>LP tokens sent to the void. Forever.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🚫</span>
+                            <div>
+                                <h4>No Team Tokens</h4>
+                                <p>Fair launch. No insider allocation.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🤝</span>
+                            <div>
+                                <h4>Community Owned</h4>
+                                <p>100% decentralized chaos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
+                            <span class="terminal-title">chonk_terminal.exe</span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="terminal-line">
+                                <span class="prompt">$</span>
+                                <span class="command">whoami</span>
+                            </div>
+                            <div class="terminal-line output">chonk_investor</div>
+                            <div class="terminal-line">
+                                <span class="prompt">$</span>
+                                <span class="command">cat mission.txt</span>
+                            </div>
+                            <div class="terminal-line output">make_number_go_up</div>
+                            <div class="terminal-line">
+                                <span class="prompt">$</span>
+                                <span class="command">sudo apt-get install lambo</span>
+                            </div>
+                            <div class="terminal-line output error">Error: Insufficient funds</div>
+                            <div class="terminal-line">
+                                <span class="prompt">$</span>
+                                <span class="cursor">_</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tokenomics Section -->
+    <section id="tokenomics" class="tokenomics section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">02 // THE MATH</span>
+                <h2 class="section-title">Tokenomics</h2>
+            </div>
+            <div class="tokenomics-grid">
+                <div class="tokenomics-card main-card">
+                    <h3>Total Supply</h3>
+                    <div class="supply-number">1,000,000,000</div>
+                    <span class="supply-label">$CHONK</span>
+                    <p class="supply-note">Fixed supply. No minting. No bullshit.</p>
+                </div>
+                <div class="tokenomics-breakdown">
+                    <div class="breakdown-item">
+                        <div class="breakdown-bar">
+                            <div class="breakdown-fill" style="width: 50%"></div>
+                        </div>
+                        <div class="breakdown-info">
+                            <span class="breakdown-label">Liquidity Pool</span>
+                            <span class="breakdown-value">50%</span>
+                        </div>
+                    </div>
+                    <div class="breakdown-item">
+                        <div class="breakdown-bar">
+                            <div class="breakdown-fill" style="width: 30%"></div>
+                        </div>
+                        <div class="breakdown-info">
+                            <span class="breakdown-label">Community Rewards</span>
+                            <span class="breakdown-value">30%</span>
+                        </div>
+                    </div>
+                    <div class="breakdown-item">
+                        <div class="breakdown-bar">
+                            <div class="breakdown-fill" style="width: 15%"></div>
+                        </div>
+                        <div class="breakdown-info">
+                            <span class="breakdown-label">Marketing</span>
+                            <span class="breakdown-value">15%</span>
+                        </div>
+                    </div>
+                    <div class="breakdown-item">
+                        <div class="breakdown-bar">
+                            <div class="breakdown-fill" style="width: 5%"></div>
+                        </div>
+                        <div class="breakdown-info">
+                            <span class="breakdown-label">Dev (Locked)</span>
+                            <span class="breakdown-value">5%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tax-info">
+                    <div class="tax-box">
+                        <span class="tax-label">Buy Tax</span>
+                        <span class="tax-value">0%</span>
+                    </div>
+                    <div class="tax-box">
+                        <span class="tax-label">Sell Tax</span>
+                        <span class="tax-value">0%</span>
+                    </div>
+                    <div class="tax-box">
+                        <span class="tax-label">Transfer Tax</span>
+                        <span class="tax-value">0%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section id="roadmap" class="roadmap section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">03 // THE PLAN</span>
+                <h2 class="section-title">Roadmap</h2>
+            </div>
+            <div class="roadmap-timeline">
+                <div class="roadmap-item completed">
+                    <div class="roadmap-marker"></div>
+                    <div class="roadmap-content">
+                        <span class="roadmap-phase">Phase 1: Genesis</span>
+                        <h3>Launch & Chaos</h3>
+                        <ul>
+                            <li>Token creation</li>
+                            <li>Website launch</li>
+                            <li>Social media presence</li>
+                            <li>First 1000 holders</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="roadmap-item completed">
+                    <div class="roadmap-marker"></div>
+                    <div class="roadmap-content">
+                        <span class="roadmap-phase">Phase 2: Expansion</span>
+                        <h3>Growth & Memes</h3>
+                        <ul>
+                            <li>CoinGecko listing</li>
+                            <li>CoinMarketCap listing</li>
+                            <li>Meme contests</li>
+                            <li>Community NFTs</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="roadmap-item active">
+                    <div class="roadmap-marker"></div>
+                    <div class="roadmap-content">
+                        <span class="roadmap-phase">Phase 3: Utility? (Current)</span>
+                        <h3>Maybe Do Something</h3>
+                        <ul>
+                            <li>Merch store (hats with cat ears)</li>
+                            <li>Staking (if we figure out how)</li>
+                            <li>Charity donation (cat shelters)</li>
+                            <li>CEX listings</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="roadmap-item">
+                    <div class="roadmap-marker"></div>
+                    <div class="roadmap-content">
+                        <span class="roadmap-phase">Phase 4: Moon</span>
+                        <h3>World Domination</h3>
+                        <ul>
+                            <li>Buy an island?</li>
+                            <li>Space program</li>
+                            <li>Replace fiat currency</li>
+                            <li>Retire early</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section id="community" class="community section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">04 // THE PEOPLE</span>
+                <h2 class="section-title">Join the Chonk</h2>
+            </div>
+            <div class="community-grid">
+                <a href="#" class="community-card twitter">
+                    <div class="community-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                        </svg>
+                    </div>
+                    <h3>Twitter / X</h3>
+                    <p>Follow for memes, updates, and occasional market manipulation.</p>
+                    <span class="community-link">@ChonkCoin →</span>
+                </a>
+                <a href="#" class="community-card telegram">
+                    <div class="community-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                        </svg>
+                    </div>
+                    <h3>Telegram</h3>
+                    <p>Real-time chat. Price predictions. Copium reserves.</p>
+                    <span class="community-link">t.me/ChonkCoin →</span>
+                </a>
+                <a href="#" class="community-card discord">
+                    <div class="community-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+                        </svg>
+                    </div>
+                    <h3>Discord</h3>
+                    <p>Voice chats, gaming sessions, and collective delusion.</p>
+                    <span class="community-link">discord.gg/chonk →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">05 // QUESTIONS</span>
+                <h2 class="section-title">FAQ</h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Is this a scam?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Technically? No. We have a real contract, locked liquidity, and transparent team. But it's a meme coin, so invest only what you can afford to lose to zero. This is casino money, not college fund money.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What's the utility?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Making you laugh and potentially rich. Also, community governance on which cat memes we should pin next. Real utility is for nerds with "roadmaps" and "whitepapers."</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>How do I buy?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>1. Get ETH or BNB<br>2. Install MetaMask<br>3. Connect to Uniswap/PancakeSwap<br>4. Paste our contract address<br>5. Set slippage to 5%<br>6. Pray</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>When moon?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>🌙 Soon™<br><br>(Seriously though, crypto markets are unpredictable. We focus on building community and creating value through engagement, not pump promises.)</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Why a fat cat?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Because "chonk" is internet culture at its finest. It represents abundance, confidence, and not giving a damn. Also, cats rule the internet. It's basic math.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🐱</span>
+                    <span class="footer-logo">$CHONK</span>
+                    <p>The heaviest meme coin in existence.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navigate</h4>
+                        <ul>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#tokenomics">Tokenomics</a></li>
+                            <li><a href="#roadmap">Roadmap</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#">Whitepaper (Meme)</a></li>
+                            <li><a href="#">Audit</a></li>
+                            <li><a href="#">Brand Assets</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Disclaimer</a></li>
+                            <li><a href="#">Terms</a></li>
+                            <li><a href="#">Privacy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 $CHONK. All rights reserved. Not financial advice. DYOR.</p>
+                <p class="footer-meme">Made with 💎🙌 and excessive caffeine.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
